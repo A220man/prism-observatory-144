@@ -1,0 +1,40 @@
+{
+  "name": "prism-observatory-144",
+  "version": "1.0.0",
+  "description": "An open source design system that's fully customizable and agent ready",
+  "main": "src/index.tsx",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "astryx": "node node_modules/@astryxdesign/cli/clients/cli/bin/astryx.mjs"
+  },
+  "keywords": [
+    "design-system",
+    "astarx",
+    "stylex",
+    "react"
+  ],
+  "author": "Ryan Vo",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@astryxdesign/cli": "^0.7.20",
+    "@astryxdesign/core": "^0.7.20",
+    "@astryxdesign/theme-neutral": "^0.7.20",
+    "@stylexjs/stylex": "^0.19.2",
+    "@testing-library/react": "^14.3.1",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^3.1.0",
+    "jsdom": "^22.1.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.1",
+    "vitest": "^1.6.1"
+  }
+}
