@@ -1,12 +1,12 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
 import { ThemeProvider } from '@astryxdesign/core';
-import { NeutralTheme } from '@astryxdesign/theme-neutral';
+import { neutralTheme } from '@astryxdesign/theme-neutral';
 import App from './App';
 
 ReactDOM.render(
   <React.StrictMode>
-    <ThemeProvider theme={NeutralTheme}>
+    <ThemeProvider theme={neutralTheme}>
       <App />
     </ThemeProvider>
   </React.StrictMode>,
