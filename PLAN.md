@@ -21,3 +21,15 @@ Implementation: `package.json`, `stylex.config.ts`, `src/index.tsx`
 
 Tests: `tests/core-setup.test.ts`
 
+### fp002-about-page — About page feature
+
+Status: planned
+
+Acceptance:
+- About page component under /about route
+- Links to GitHub and documentation
+
+Implementation: `src/routes/about.tsx`, `vite.config.ts route config`
+
+Tests: `tests/about-page.test.ts`
+
