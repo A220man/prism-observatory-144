@@ -4,7 +4,7 @@ Each round completes one feature or repair. Future items are planned, not implem
 
 ## Current round
 
-fp001-core-setup
+fp002-about-page
 
 ## Roadmap
 
@@ -23,7 +23,7 @@ Tests: `tests/core-setup.test.ts`
 
 ### fp002-about-page — About page feature
 
-Status: planned
+Status: in_progress
 
 Acceptance:
 - About page component under /about route

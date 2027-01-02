@@ -1,4 +1,5 @@
 import React from 'react';
+import About from './routes/about'
 
 function App() {
   return (
@@ -11,9 +12,14 @@ function App() {
       <h1 style={{ marginBottom: '1rem' }}>
         prism-observatory-144 — Astryx Design System
       </h1>
-      <p style={{ color: '#666' }}>
+      <p style={{ color: '#666', marginBottom: '1.5rem' }}>
         A customizable design system fully ready for AI assistants and agents.
       </p>
+      <nav style={{ marginBottom: '1.5rem' }}>
+        <a href="/about" style={{ marginRight: '1rem', textDecoration: 'none', color: '#0066cc' }}>
+          About
+        </a>
+      </nav>
       <hr />
       <p>
         This is a basic Astryx-configured React application.
@@ -23,4 +29,4 @@ function App() {
   );
 }
 
-export default App;
+export default App

@@ -1,5 +1,5 @@
 {
   "schema_version":1,
-  "current_feature":"fp001-core-setup",
-  "features":[{"id":"fp001-core-setup","title":"Core package installation and configuration","status":"done","acceptance":["package.json with @astryxdesign/core dependency","stylex config file","basic React app entry point"],"implementation":["package.json","stylex.config.ts","src/index.tsx"],"tests":["tests/core-setup.test.ts"]},{"id":"fp002-about-page","title":"About page feature","status":"planned","acceptance":["About page component under /about route","Links to GitHub and documentation"],"implementation":["src/routes/about.tsx","vite.config.ts route config"],"tests":["tests/about-page.test.ts"]}]
+  "current_feature":"fp002-about-page",
+  "features":[{"id":"fp001-core-setup","title":"Core package installation and configuration","status":"done","acceptance":["package.json with @astryxdesign/core dependency","stylex config file","basic React app entry point"],"implementation":["package.json","stylex.config.ts","src/index.tsx"],"tests":["tests/core-setup.test.ts"]},{"id":"fp002-about-page","title":"About page feature","status":"in_progress","acceptance":["About page component under /about route","Links to GitHub and documentation"],"implementation":["src/routes/about.tsx","vite.config.ts route config"],"tests":["tests/about-page.test.ts"]}]
 }
